@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hamburger Navbar</title>
+
+<style>
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #222;
+    color: white;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+#check {
+    display: none;
+}
+
+label {
+    display: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+
+    label {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        width: 100%;
+        text-align: center;
+    }
+
+    .menu a {
+        display: block;
+        padding: 10px;
+    }
+
+    #check:checked ~ .menu {
+        display: block;
+    }
+
+    nav {
+        flex-wrap: wrap;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+
+    <h2>ShopEase</h2>
+
+    <input type="checkbox" id="check">
+
+    <label for="check">☰</label>
+
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">Products</a>
+        <a href="#">Categories</a>
+        <a href="#">Deals</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <div>
+        Cart 🛒 &nbsp; Login
+    </div>
+
+</nav>
+
+</body>
+</html>
