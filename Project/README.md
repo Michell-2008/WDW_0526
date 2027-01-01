@@ -13,7 +13,7 @@ A responsive student-planning website built.
 - CSS hover effects and custom visual elements
 
 ## Project files
-- `index.html` — website content and structure
+- `Project.html` — website content and structure
 - `style.css` — colours, layout, typography and responsive styling
 - `images/` — optional folder for local images
 
