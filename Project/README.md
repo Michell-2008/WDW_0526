@@ -1,6 +1,6 @@
 # Student Study Hub
 
-A responsive student-planning website built using **HTML5 and CSS3**.
+A responsive student-planning website built using.
 
 ## Features
 - Navigation links to each page section
