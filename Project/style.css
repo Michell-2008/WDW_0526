@@ -111,5 +111,19 @@ footer {
     padding: 15px;
 }
 
+/* For Mobile Screen */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+    }
 
+    .navbar ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
 
