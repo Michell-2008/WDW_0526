@@ -1,6 +1,6 @@
 # Student Study Hub
 
-A responsive student-planning website built using.
+A responsive student-planning website built.
 
 ## Features
 - Navigation links to each page section
@@ -20,11 +20,7 @@ A responsive student-planning website built using.
 ## How to run
 1. Download or clone this repository.
 2. Open the project folder in Visual Studio Code.
-3. Open `index.html` in a browser, or use the Live Server extension.
-
-## Technologies
-- HTML5
-- CSS3
+3. Open `project.html` in a browser, or use the Live Server extension.
 
 ## Note
 The timetable, subject information and assignment list are sample content. Edit them to match your own study routine.
